@@ -30,7 +30,7 @@ Because of the sheer weight and gravity of this endeavor, **a structured Discord
 
 The complete philosophical background, tactical design principles, and strategic vision behind `solar-flare-sentinel` are fully articulated on Substack. 
 
-🔗 **Read the Deep Dive on Substack:** *[Link to be updated here soon]*
+🔗 **Read the Deep Dive on Substack:** [Noah & AI Partners: Solar Flare Sentinel—The Autonomous Shield Against Space Weather](https://open.substack.com/pub/noahblueshieldlog/p/noah-and-ai-partners-solar-flare?utm_source=share&utm_medium=android&r=7ihy28)
 
 ---
 
